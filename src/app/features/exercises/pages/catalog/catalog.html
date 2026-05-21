@@ -1,0 +1,152 @@
+<body class="font-body-md text-on-background selection:bg-primary-container selection:text-on-primary-container pb-32">
+    <!-- TopAppBar Shell -->
+    <header
+        class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-margin-mobile h-16 bg-surface border-b border-outline-variant">
+        <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-full overflow-hidden border border-primary-fixed">
+                <img alt="Usuario" class="w-full h-full object-cover"
+                    data-alt="A focused calisthenics athlete profile picture, captured in high-contrast black and white with dramatic side lighting. The athlete exhibits a determined expression, embodying the discipline and peak performance of the brand. The background is a minimalist, dark architectural gym setting with deep slate tones and sharp technical details."
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuA7zr_CMLBWX4i8gssukSnoJ36Zkev_2QXaKYcIzwYehNenOYr6vygXTVR_wxJChHGjE4yb78zYCk-d1jtBlY1pooJ9dab0ysiMUQWHpgpusUyhH81oQxkMlByB85MQuDl3esznRCYCuUfb9mdeBqEleZjsBRiWpXAW4DNGh27KKAj6GVCb-oiwxtmvJyGm-FTs3diohrCbR4eSEIdH4PNRF-E3lADjI0BOK6sO0PaZIvOxHlbp4_iWji3IWMtXY-c4gD-daC_JAWqG" />
+            </div>
+            <h1 class="font-headline-md text-headline-md font-bold tracking-tighter text-primary-fixed">CALISTHENICS
+            </h1>
+        </div>
+        <button
+            class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-surface-container-high transition-colors active:scale-95 duration-150">
+            <span class="material-symbols-outlined text-on-surface-variant" data-icon="settings">settings</span>
+        </button>
+    </header>
+    <main class="mt-20 px-margin-mobile max-w-container-max mx-auto">
+        <!-- Search and Filter Section -->
+        <section class="mb-8">
+            <div class="relative w-full mb-6">
+                <span class="absolute left-4 top-1/2 -translate-y-1/2 material-symbols-outlined text-outline"
+                    data-icon="search">search</span>
+                <input
+                    class="w-full bg-surface-container-low border border-outline-variant rounded-xl py-4 pl-12 pr-4 text-on-surface placeholder:text-outline focus:outline-none focus:border-primary-fixed transition-all font-body-md"
+                    placeholder="Buscar ejercicios..." type="text" />
+            </div>
+            <!-- Chips Level -->
+            <div class="mb-6">
+                <p class="font-label-md text-label-md text-outline uppercase mb-3 tracking-widest">Nivel de Intensidad
+                </p>
+                <div class="flex gap-2 overflow-x-auto pb-2 no-scrollbar">
+                    <button
+                    class="px-5 py-2 rounded-full bg-primary-container text-on-primary-container font-label-md text-label-md transition-transform active:scale-95">Todos</button>
+                    <button
+                        (click)="onClickDifficulty('Beginner')"
+                        class="px-5 py-2 rounded-full border border-outline-variant text-on-surface-variant font-label-md text-label-md hover:border-primary-fixed transition-colors">Principiante</button>
+                    <button
+                        (click)="onClickDifficulty('Intermediate')"
+                        class="px-5 py-2 rounded-full border border-outline-variant text-on-surface-variant font-label-md text-label-md hover:border-primary-fixed transition-colors">Intermedio</button>
+                    <button
+                        (click)="onClickDifficulty('Advanced')"
+                        class="px-5 py-2 rounded-full border border-outline-variant text-on-surface-variant font-label-md text-label-md hover:border-primary-fixed transition-colors">Avanzado</button>
+                </div>
+            </div>
+            <!-- Chips Muscle Group -->
+            <div class="mb-2">
+                <p class="font-label-md text-label-md text-outline uppercase mb-3 tracking-widest">Grupo Muscular</p>
+                <div class="flex gap-2 overflow-x-auto pb-2 no-scrollbar">
+                    <button
+                        class="flex items-center gap-2 px-5 py-2 rounded-xl bg-surface-container border border-outline-variant text-on-surface-variant font-label-md text-label-md hover:bg-surface-container-high transition-colors">
+                        <span class="material-symbols-outlined text-[18px]"
+                            data-icon="fitness_center">fitness_center</span>
+                        Pecho
+                    </button>
+                    <button
+                        class="flex items-center gap-2 px-5 py-2 rounded-xl bg-surface-container border border-outline-variant text-on-surface-variant font-label-md text-label-md hover:bg-surface-container-high transition-colors">
+                        <span class="material-symbols-outlined text-[18px]"
+                            data-icon="fitness_center">fitness_center</span>
+                        Cintura
+                    </button>
+                    <button
+                        class="flex items-center gap-2 px-5 py-2 rounded-xl bg-surface-container border border-outline-variant text-on-surface-variant font-label-md text-label-md hover:bg-surface-container-high transition-colors">
+                        <span class="material-symbols-outlined text-[18px]"
+                            data-icon="fitness_center">fitness_center</span>
+                        Cuello
+                    </button>
+                    <button
+                        class="flex items-center gap-2 px-5 py-2 rounded-xl bg-surface-container border border-outline-variant text-on-surface-variant font-label-md text-label-md hover:bg-surface-container-high transition-colors">
+                        <span class="material-symbols-outlined text-[18px]" data-icon="back_hand">back_hand</span>
+                        Espalda
+                    </button>
+                    <button
+                        class="flex items-center gap-2 px-5 py-2 rounded-xl bg-surface-container border border-outline-variant text-on-surface-variant font-label-md text-label-md hover:bg-surface-container-high transition-colors">
+                        <span class="material-symbols-outlined text-[18px]" data-icon="back_hand">back_hand</span>
+                        Muslos
+                    </button>
+                    <button
+                        class="flex items-center gap-2 px-5 py-2 rounded-xl bg-surface-container border border-outline-variant text-on-surface-variant font-label-md text-label-md hover:bg-surface-container-high transition-colors">
+                        <span class="material-symbols-outlined text-[18px]"
+                            data-icon="directions_run">directions_run</span>
+                        Piernas
+                    </button>
+                    <button
+                        class="flex items-center gap-2 px-5 py-2 rounded-xl bg-surface-container border border-outline-variant text-on-surface-variant font-label-md text-label-md hover:bg-surface-container-high transition-colors">
+                        <span class="material-symbols-outlined text-[18px]"
+                            data-icon="directions_run">directions_run</span>
+                        Brazos
+                    </button>
+                    <button
+                        class="flex items-center gap-2 px-5 py-2 rounded-xl bg-surface-container border border-outline-variant text-on-surface-variant font-label-md text-label-md hover:bg-surface-container-high transition-colors">
+                        <span class="material-symbols-outlined text-[18px]"
+                            data-icon="directions_run">cardio_load</span>
+                        Cardio
+                    </button>
+                    <button
+                        class="flex items-center gap-2 px-5 py-2 rounded-xl bg-surface-container border border-outline-variant text-on-surface-variant font-label-md text-label-md hover:bg-surface-container-high transition-colors">
+                        <span class="material-symbols-outlined text-[18px]"
+                            data-icon="directions_run">directions_run</span>
+                        Antebrazos
+                    </button>
+                    <button
+                        class="flex items-center gap-2 px-5 py-2 rounded-xl bg-surface-container border border-outline-variant text-on-surface-variant font-label-md text-label-md hover:bg-surface-container-high transition-colors">
+                        <span class="material-symbols-outlined text-[18px]"
+                            data-icon="accessibility_new">accessibility_new</span>
+                        Core
+                    </button>
+                    <button
+                        class="flex items-center gap-2 px-5 py-2 rounded-xl bg-surface-container border border-outline-variant text-on-surface-variant font-label-md text-label-md hover:bg-surface-container-high transition-colors">
+                        <span class="material-symbols-outlined text-[18px]"
+                            data-icon="accessibility_new">accessibility_new</span>
+                        Hombros
+                    </button>
+                </div>
+            </div>
+        </section>
+        <!-- Exercise Grid -->
+
+        <app-exercise-list [exercises]="exercises()"></app-exercise-list>
+    </main>
+    <!-- BottomNavBar Shell -->
+    <nav
+        class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 py-2 pb-safe bg-surface-container border-t border-outline-variant shadow-lg rounded-t-xl">
+        <div
+            class="flex flex-col items-center justify-center text-on-surface-variant hover:text-on-surface transition-colors cursor-pointer group">
+            <span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+            <span class="font-label-md text-label-md">Dashboard</span>
+        </div>
+        <!-- ACTIVE ITEM: Catálogo -->
+        <div
+            class="flex flex-col items-center justify-center bg-primary-container text-on-primary-container rounded-full px-4 py-1 active:scale-90 transition-transform duration-200 cursor-pointer">
+            <span class="material-symbols-outlined" data-icon="fitness_center"
+                style="font-variation-settings: 'FILL' 1;">fitness_center</span>
+            <span class="font-label-md text-label-md">Catálogo</span>
+        </div>
+        <div
+            class="flex flex-col items-center justify-center text-on-surface-variant hover:text-on-surface transition-colors cursor-pointer group">
+            <span class="material-symbols-outlined" data-icon="calendar_today">calendar_today</span>
+            <span class="font-label-md text-label-md">Planer</span>
+        </div>
+        <div
+            class="flex flex-col items-center justify-center text-on-surface-variant hover:text-on-surface transition-colors cursor-pointer group">
+            <span class="material-symbols-outlined" data-icon="military_tech">military_tech</span>
+            <span class="font-label-md text-label-md">Progreso</span>
+        </div>
+    </nav>
+    <!-- FAB Action (Contextual: Filter/Add) -->
+    <button
+        class="fixed right-6 bottom-24 w-14 h-14 bg-primary-fixed text-on-primary-fixed rounded-full shadow-2xl flex items-center justify-center active:scale-90 transition-transform duration-150 z-40">
+        <span class="material-symbols-outlined text-[28px]" data-icon="filter_list">filter_list</span>
+    </button>
