@@ -1,0 +1,153 @@
+<section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+    @for (item of exercises(); track $index) {
+        <div
+            class="group relative bg-surface-container-low rounded-xl border border-outline-variant overflow-hidden hover:border-primary-fixed-dim transition-all duration-300">
+            <div class="aspect-video w-full overflow-hidden bg-surface-dim">
+                <img alt="Muscle Up"
+                    class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 opacity-80 group-hover:opacity-100"
+                    data-alt="A professional calisthenics athlete performing a perfect muscle-up on outdoor park bars at twilight. The lighting is moody and cinematic, with electric lime highlights from nearby digital displays. The atmosphere is intense and high-performance, emphasizing the strength and explosive energy of the movement against a dark, industrial city background."
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuDtZ98UT4ecmsmZehrqoqHH23WLv1QjtU4h0WpiD0m6QwQwpsQsuX0EKzEHutaY-9y5n69xwe2Sk7QixFB5xXuuzDGOcYSfnOqmnrtmfkrA9vooYQXb0uPF4miGuYJU1BbNbjdGoNWio_eTrWO-tpFU5hZn22PvGQppMNx43uFK3e-pe66TPEK58b0pomxyGr8rAAfk9EQYOAtpLJPO6Fss-FlEBm6X84RMSxkXLAZ3a6iRJIhUGfpitv2ijsIKAJvUsj_3ydkaC_Do" />
+            </div>
+            <div class="p-5">
+                <div class="flex justify-between items-start mb-2">
+                    <h3 class="font-headline-md text-headline-md text-primary">{{ item.name }}</h3>
+                    <span class="material-symbols-outlined text-primary-fixed" data-icon="military_tech"
+                        style="font-variation-settings: 'FILL' 1;">military_tech</span>
+                </div>
+                <div class="flex items-center gap-4">
+                    @if (item.difficulty == 'Advanced') {
+                        <span
+                            class="font-label-md text-label-md px-3 py-1 bg-error-container text-on-error-container rounded-lg uppercase tracking-wider">{{ item.difficulty }}</span>
+                    }@else {
+                        <span
+                            class="font-label-md text-label-md px-3 py-1 bg-secondary-container text-on-secondary-container rounded-lg uppercase tracking-wider">{{ item.difficulty }}</span>
+                    }
+                    <div class="flex items-center gap-1 text-on-surface-variant">
+                        <span class="material-symbols-outlined text-[16px]" data-icon="back_hand">back_hand</span>
+                        <span class="font-label-md text-label-md">Espalda / Brazos</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    }
+    <!-- Card 1: Muscle-Up -->
+    <!-- Card 2: Flexiones Arqueras -->
+    <div
+        class="group relative bg-surface-container-low rounded-xl border border-outline-variant overflow-hidden hover:border-primary-fixed-dim transition-all duration-300">
+        <div class="aspect-video w-full overflow-hidden bg-surface-dim">
+            <img alt="Archer Pushups"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 opacity-80 group-hover:opacity-100"
+                data-alt="Close-up of an athlete doing archer push-ups in a dark, minimalist home gym. The floor is deep slate tile, and the athlete's muscles are defined by sharp, cool-toned lighting. Electric lime glows emanate from a circular progress bar on a nearby tablet. The image conveys discipline, precision, and technical focus in a high-contrast environment."
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBmMaUIWW-8vfa3sgCsfIChnZyAmilcEsIAxjE2Gerxr2C7wTuituOva3c-aAOHsdZHGhn2bI-EZn82mvpmYrIA51zVcxq0ys4BrcT2N9MnyUJcoGDlnGVp4wRYg6l3oOSmpQAxPabD4QIAiGHdEFBwCYEhs5JZSYThup8QqE9lAchErrsOcL6urbqmxlL2DfnP_DZmrXtPylE9epXIhzLpfFu-Gni34Y0flKeVzS4GI81I7b5ICHLi-aJujszuVBI7pUzEahh_ukYv" />
+        </div>
+        <div class="p-5">
+            <div class="flex justify-between items-start mb-2">
+                <h3 class="font-headline-md text-headline-md text-primary">Flexiones Arqueras</h3>
+                <span class="material-symbols-outlined text-on-surface-variant" data-icon="bolt">bolt</span>
+            </div>
+            <div class="flex items-center gap-4">
+                <div class="flex items-center gap-1 text-on-surface-variant">
+                    <span class="material-symbols-outlined text-[16px]" data-icon="fitness_center">fitness_center</span>
+                    <span class="font-label-md text-label-md">Pecho</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Card 3: Dominadas -->
+    <div
+        class="group relative bg-surface-container-low rounded-xl border border-outline-variant overflow-hidden hover:border-primary-fixed-dim transition-all duration-300">
+        <div class="aspect-video w-full overflow-hidden bg-surface-dim">
+            <img alt="Pull Ups"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 opacity-80 group-hover:opacity-100"
+                data-alt="Wide shot of a minimalist calisthenics station in a vast architectural space. An athlete is performing strict pull-ups, silhouetted against a large window with blue-hour lighting. The scene is dominated by deep slates and grays, with a single electric lime accent on their sports watch. The mood is serene, focusing on the flow state of pure strength."
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuAVvKu-dy-_9cqHLjeKCcqxM8NDOBBdFGRZZbWTOt90XmxnoC1hJBXkcNI3pRGZGMnrHUi4fe1KftBrIPmClkC_QBgxxgkLQgvxpq3c4l-NJWCxRWBLQKHfKxf0ufVXKVuP0gWpiK2j4OIPl-MNPn6aUrdIRgrybcDiAlOOjLPBouUY4Pzqsk32mcaTwym8aIwdnnh5gppypLsCHALc569o4WUYfN6XvyAldaqFMNrcCsN2rX-uTfHL_l3hs8d_VEu7-tKPRMv53R9V" />
+        </div>
+        <div class="p-5">
+            <div class="flex justify-between items-start mb-2">
+                <h3 class="font-headline-md text-headline-md text-primary">Dominadas</h3>
+                <span class="material-symbols-outlined text-on-surface-variant" data-icon="expand_less">expand_less</span>
+            </div>
+            <div class="flex items-center gap-4">
+                <span
+                    class="font-label-md text-label-md px-3 py-1 bg-surface-variant text-on-surface-variant rounded-lg uppercase tracking-wider">Principiante</span>
+                <div class="flex items-center gap-1 text-on-surface-variant">
+                    <span class="material-symbols-outlined text-[16px]" data-icon="back_hand">back_hand</span>
+                    <span class="font-label-md text-label-md">Espalda</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Card 4: L-Sit -->
+    <div
+        class="group relative bg-surface-container-low rounded-xl border border-outline-variant overflow-hidden hover:border-primary-fixed-dim transition-all duration-300">
+        <div class="aspect-video w-full overflow-hidden bg-surface-dim">
+            <img alt="L-Sit"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 opacity-80 group-hover:opacity-100"
+                data-alt="A focused calisthenics practitioner holding a perfect L-sit on floor parallettes. The setting is a dark studio with polished concrete floors reflecting subtle electric lime neon lines. High-contrast lighting highlights the core activation. The overall aesthetic is technically sharp and modern, echoing a professional performance environment."
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuANzu-onAlTzCXKdLVV0uZv_TV7B7c7fdif5L4RxGKo1oX5a_6x5nX74dX8_d5kQZ8LqGLzMv_FueTnpm991KsBQ24VX4WYFGxJ1hk1E5k3AorUPmD6VXNLtwhPVm9QMt_ChDUUwLAYUbJR_xe73zCe_5VnIG1N_NKH_0pgCuW0aC106IL8DHAtFBNsGhsuoiafTLL21De_cqlD-TkWHvN1nxqawUMK0l1GnMEJ-oWYWJvh3l1wW-5J8pJPqEz2-KvOBdfxJyxJGPix" />
+        </div>
+        <div class="p-5">
+            <div class="flex justify-between items-start mb-2">
+                <h3 class="font-headline-md text-headline-md text-primary">L-Sit</h3>
+                <span class="material-symbols-outlined text-on-surface-variant" data-icon="timer">timer</span>
+            </div>
+            <div class="flex items-center gap-4">
+                <span
+                    class="font-label-md text-label-md px-3 py-1 bg-secondary-container text-on-secondary-container rounded-lg uppercase tracking-wider">Intermedio</span>
+                <div class="flex items-center gap-1 text-on-surface-variant">
+                    <span class="material-symbols-outlined text-[16px]"
+                        data-icon="accessibility_new">accessibility_new</span>
+                    <span class="font-label-md text-label-md">Core</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Card 5: Sentadilla Pistola -->
+    <div
+        class="group relative bg-surface-container-low rounded-xl border border-outline-variant overflow-hidden hover:border-primary-fixed-dim transition-all duration-300">
+        <div class="aspect-video w-full overflow-hidden bg-surface-dim">
+            <img alt="Pistol Squat"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 opacity-80 group-hover:opacity-100"
+                data-alt="Athlete performing a pistol squat on a textured dark rubber mat. The scene is shot from a low angle to emphasize balance and lower body strength. Harsh, directional lighting creates long shadows on the deep slate floor. Accents of electric lime appear in the branding on the gym equipment, maintaining a cohesive high-performance visual style."
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDR2JyJyIHapJ3lwrsCOLbRcVAxUuq0FyfSuvPrZpmOSZvHwf0T3ExqAfDpnbBxv2YTED72O-mTG5ytrdFbXPa9x4zYatI-cL6-KMCmJT8S0XmF5JkcJSZNCzvUhClvU5tjCui5myM0lMxEbfEOqT2tKm7Z5OXZGh0t6Jc9Jn8oY827JvJPq-NpvjVCfAA_sdkhHjhcWHb5xz6hmtOGJGGmPoAboOHwSSokw62dwtPG0isgvxaU9FFGcTHfFG65y6NuxMaeIr6ZqL69" />
+        </div>
+        <div class="p-5">
+            <div class="flex justify-between items-start mb-2">
+                <h3 class="font-headline-md text-headline-md text-primary">Sentadilla Pistola</h3>
+                <span class="material-symbols-outlined text-on-surface-variant" data-icon="balance">balance</span>
+            </div>
+            <div class="flex items-center gap-4">
+                <span
+                    class="font-label-md text-label-md px-3 py-1 bg-error-container text-on-error-container rounded-lg uppercase tracking-wider">Avanzado</span>
+                <div class="flex items-center gap-1 text-on-surface-variant">
+                    <span class="material-symbols-outlined text-[16px]" data-icon="directions_run">directions_run</span>
+                    <span class="font-label-md text-label-md">Piernas</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Card 6: Fondos -->
+    <div
+        class="group relative bg-surface-container-low rounded-xl border border-outline-variant overflow-hidden hover:border-primary-fixed-dim transition-all duration-300">
+        <div class="aspect-video w-full overflow-hidden bg-surface-dim">
+            <img alt="Dips"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 opacity-80 group-hover:opacity-100"
+                data-alt="Technical focus on triceps and chest during parallel bar dips. The shot is captured in a minimalist dark environment with surgical precision lighting. Deep slate tones dominate the shadows while bright, crisp whites hit the highlights of the athlete's physique. Vibrant electric lime status markers on a wall-mounted display add a technical, data-driven feel."
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCPe-Ha0EazQfb65PE5EK7ZhyhHdcfgD1gF5XgLipMpyxNL39TtfORQuCF0MBOuQnAggtAJkDgQ2VO8-oMlj1-e45QByh8T3Ot_Q5ID0VZHUzZu_LgA0IwLq2hIXRzgyXMBgAnZ99Lp1MVhqtIxpc2u2kB6U5qTM8GRFhUprJ2QyCD99FgUbWeCH1weN34gWIV4GIvw0F4eUxeWwALKm19Tg1jzBbPch52zFr0R8g67vj_m4ZwnrDKkojTriIIJHBHgW5VU9YzglqC_" />
+        </div>
+        <div class="p-5">
+            <div class="flex justify-between items-start mb-2">
+                <h3 class="font-headline-md text-headline-md text-primary">Fondos</h3>
+                <span class="material-symbols-outlined text-on-surface-variant" data-icon="expand_more">expand_more</span>
+            </div>
+            <div class="flex items-center gap-4">
+                <span
+                    class="font-label-md text-label-md px-3 py-1 bg-surface-variant text-on-surface-variant rounded-lg uppercase tracking-wider">Principiante</span>
+                <div class="flex items-center gap-1 text-on-surface-variant">
+                    <span class="material-symbols-outlined text-[16px]" data-icon="fitness_center">fitness_center</span>
+                    <span class="font-label-md text-label-md">Pecho / Tríceps</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
