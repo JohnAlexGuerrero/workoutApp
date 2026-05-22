@@ -48,70 +48,15 @@
             <div class="mb-2">
                 <p class="font-label-md text-label-md text-outline uppercase mb-3 tracking-widest">Grupo Muscular</p>
                 <div class="flex gap-2 overflow-x-auto pb-2 no-scrollbar">
-                    <button
-                        class="flex items-center gap-2 px-5 py-2 rounded-xl bg-surface-container border border-outline-variant text-on-surface-variant font-label-md text-label-md hover:bg-surface-container-high transition-colors">
-                        <span class="material-symbols-outlined text-[18px]"
-                            data-icon="fitness_center">fitness_center</span>
-                        Pecho
-                    </button>
-                    <button
-                        class="flex items-center gap-2 px-5 py-2 rounded-xl bg-surface-container border border-outline-variant text-on-surface-variant font-label-md text-label-md hover:bg-surface-container-high transition-colors">
-                        <span class="material-symbols-outlined text-[18px]"
-                            data-icon="fitness_center">fitness_center</span>
-                        Cintura
-                    </button>
-                    <button
-                        class="flex items-center gap-2 px-5 py-2 rounded-xl bg-surface-container border border-outline-variant text-on-surface-variant font-label-md text-label-md hover:bg-surface-container-high transition-colors">
-                        <span class="material-symbols-outlined text-[18px]"
-                            data-icon="fitness_center">fitness_center</span>
-                        Cuello
-                    </button>
-                    <button
-                        class="flex items-center gap-2 px-5 py-2 rounded-xl bg-surface-container border border-outline-variant text-on-surface-variant font-label-md text-label-md hover:bg-surface-container-high transition-colors">
-                        <span class="material-symbols-outlined text-[18px]" data-icon="back_hand">back_hand</span>
-                        Espalda
-                    </button>
-                    <button
-                        class="flex items-center gap-2 px-5 py-2 rounded-xl bg-surface-container border border-outline-variant text-on-surface-variant font-label-md text-label-md hover:bg-surface-container-high transition-colors">
-                        <span class="material-symbols-outlined text-[18px]" data-icon="back_hand">back_hand</span>
-                        Muslos
-                    </button>
-                    <button
-                        class="flex items-center gap-2 px-5 py-2 rounded-xl bg-surface-container border border-outline-variant text-on-surface-variant font-label-md text-label-md hover:bg-surface-container-high transition-colors">
-                        <span class="material-symbols-outlined text-[18px]"
-                            data-icon="directions_run">directions_run</span>
-                        Piernas
-                    </button>
-                    <button
-                        class="flex items-center gap-2 px-5 py-2 rounded-xl bg-surface-container border border-outline-variant text-on-surface-variant font-label-md text-label-md hover:bg-surface-container-high transition-colors">
-                        <span class="material-symbols-outlined text-[18px]"
-                            data-icon="directions_run">directions_run</span>
-                        Brazos
-                    </button>
-                    <button
-                        class="flex items-center gap-2 px-5 py-2 rounded-xl bg-surface-container border border-outline-variant text-on-surface-variant font-label-md text-label-md hover:bg-surface-container-high transition-colors">
-                        <span class="material-symbols-outlined text-[18px]"
-                            data-icon="directions_run">cardio_load</span>
-                        Cardio
-                    </button>
-                    <button
-                        class="flex items-center gap-2 px-5 py-2 rounded-xl bg-surface-container border border-outline-variant text-on-surface-variant font-label-md text-label-md hover:bg-surface-container-high transition-colors">
-                        <span class="material-symbols-outlined text-[18px]"
-                            data-icon="directions_run">directions_run</span>
-                        Antebrazos
-                    </button>
-                    <button
-                        class="flex items-center gap-2 px-5 py-2 rounded-xl bg-surface-container border border-outline-variant text-on-surface-variant font-label-md text-label-md hover:bg-surface-container-high transition-colors">
-                        <span class="material-symbols-outlined text-[18px]"
-                            data-icon="accessibility_new">accessibility_new</span>
-                        Core
-                    </button>
-                    <button
-                        class="flex items-center gap-2 px-5 py-2 rounded-xl bg-surface-container border border-outline-variant text-on-surface-variant font-label-md text-label-md hover:bg-surface-container-high transition-colors">
-                        <span class="material-symbols-outlined text-[18px]"
-                            data-icon="accessibility_new">accessibility_new</span>
-                        Hombros
-                    </button>
+                    @for (bp of bodyParts(); track $index) {
+                        <button
+                            (click)="onClickBodyPart(bp[0])"
+                            class="flex items-center gap-2 px-5 py-2 rounded-xl bg-surface-container border border-outline-variant text-on-surface-variant font-label-md text-label-md hover:bg-surface-container-high transition-colors">
+                            <span class="material-symbols-outlined text-[18px]"
+                                data-icon="fitness_center">{{bp[1]}}</span>
+                            {{bp[0]}}
+                        </button>
+                    }
                 </div>
             </div>
         </section>
